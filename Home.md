@@ -1,4 +1,5 @@
 ========= Question 1 ============
+
 class Array
   def my_map
     output = []
