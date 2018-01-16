@@ -1,11 +1,17 @@
 ========= Question 1 ============
 
 class Array
+
   def my_map
+
     output = []
+
     self.each { |e| output << yield(e) }
+
     return output
+
   end
+
 end
 
 a = [1, 2, 3, 4]
